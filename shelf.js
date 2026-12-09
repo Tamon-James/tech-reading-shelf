@@ -120,9 +120,30 @@ const data = {
       "blog": "GitHub公式ブログ（日本語）",
       "url": "https://github.blog/jp/",
       "desc": "コードレビュー、共同開発、OSSとツールの話題。"
+    },
+    {
+      "id": "iij",
+      "name": "IIJ",
+      "blog": "IIJ Engineers Blog",
+      "url": "https://eng-blog.iij.ad.jp/",
+      "desc": "ネットワーク、Linux、サービス基盤の実践記事。"
     }
   ],
   "articles": [
+    {
+      "id": "iij-gmail-backup",
+      "company": "iij",
+      "title": "いつでも Gmail から脱出できるようにメールをバックアップしておく",
+      "url": "https://eng-blog.iij.ad.jp/archives/38324",
+      "summary": "自宅にLinuxサーバーが1台ある前提の記事。Gmailのメールを定期的に別のIMAPサーバーへ同期して、Gmailとは別に読めるようにする。削除も同期する設定では、過去の状態を保存するバックアップとは別物。",
+      "tags": [
+        "テスト・運用"
+      ],
+      "level": "実践",
+      "kind": "記事",
+      "planned": false,
+      "status": "archived"
+    },
     {
       "id": "ly-gift-tracing",
       "company": "ly",

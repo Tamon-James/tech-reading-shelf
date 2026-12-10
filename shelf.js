@@ -131,6 +131,48 @@ const data = {
   ],
   "articles": [
     {
+      "id": "meta-introduction-to-databases",
+      "company": "Meta / Coursera",
+      "title": "Introduction to Databases（データベース入門）",
+      "url": "https://www.coursera.org/learn/introduction-to-databases",
+      "summary": "データベースの基本と、MySQLでテーブルを作成し、SQLでデータを検索・更新する方法を演習で学ぶ講座。",
+      "tags": [
+        "DB"
+      ],
+      "level": "入門",
+      "kind": "動画",
+      "planned": true,
+      "status": "unread"
+    },
+    {
+      "id": "harvard-cs50x-2024-sql",
+      "company": "ハーバード大学",
+      "title": "CS50x 2024 – Lecture 7 – SQL",
+      "url": "https://www.youtube.com/watch?v=1RCMYG8RUSE",
+      "summary": "SQLiteを使い、SQLの検索・集計・テーブル結合を実例で学ぶ講義。",
+      "tags": [
+        "DB"
+      ],
+      "level": "入門",
+      "kind": "動画",
+      "planned": true,
+      "status": "unread"
+    },
+    {
+      "id": "tsukuba-database-systems-i",
+      "company": "筑波大学",
+      "title": "データベース概論Ⅰ",
+      "url": "https://ocw.tsukuba.ac.jp/course/systeminformation/database-systems-i/",
+      "summary": "北川博之先生による日本語の公開講義。リレーショナルモデル、SQL、DB設計、データの格納や問い合わせ処理まで学べる。",
+      "tags": [
+        "DB"
+      ],
+      "level": "入門",
+      "kind": "動画",
+      "planned": true,
+      "status": "unread"
+    },
+    {
       "id": "iij-gmail-backup",
       "company": "iij",
       "title": "いつでも Gmail から脱出できるようにメールをバックアップしておく",

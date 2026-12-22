@@ -131,6 +131,23 @@ const data = {
   ],
   "articles": [
     {
+      "id": "findy-hono-yusukebe",
+      "company": "Findy Media",
+      "title": "「Honoはあくまでオープンソースプロダクト」開発者でコントリビューターの私が会社員になった理由",
+      "url": "https://findy-code.io/media/articles/mychoice-yusukebe",
+      "summary": "Honoを個人開発した和田裕介さんがCloudflareに入社した経緯、OSSの独立性を保つ理由、複数の実行環境への対応、開発者体験とコミュニティについて語るインタビュー。",
+      "tags": [
+        "Webアプリ",
+        "Git・チーム開発",
+        "入社・学び方",
+        "設計・考え方"
+      ],
+      "level": "入門",
+      "kind": "記事",
+      "planned": false,
+      "status": "archived"
+    },
+    {
       "id": "meta-introduction-to-databases",
       "company": "Meta / Coursera",
       "title": "Introduction to Databases（データベース入門）",
